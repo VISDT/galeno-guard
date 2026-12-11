@@ -14,6 +14,11 @@ O GALENO GUARD foi criado para proteger você de verdade, sem complicação!
 - [6] Apagar Aplicativo Bloqueado - Só mostra o que realmente tá instalado e apaga o que o Windows bloqueia!
 
 ### 🚀 Como usar?
+
+Pesquisa **CMD** e abre como **Administrador**, depois cola:
+
+```
 python galeno_guard.py
+```
 
 # 💜 Fim do GALENO GUARD - © 2026 VISDT-GALENO - Feito com carinho!
