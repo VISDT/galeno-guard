@@ -15,10 +15,20 @@ O GALENO GUARD foi criado para proteger você de verdade, sem complicação!
 
 ### 🚀 Como usar?
 
-Pesquisa **CMD** e abre como **Administrador**, depois cola:
+**1.** Baixa o projeto: clica em **<> Code** -> **Download ZIP** e abre a pasta!
 
+**2.** Pesquisa **CMD** e abre como **Administrador**
+
+**3.** Entra DENTRO da pasta (senão dá erro!):
+```
+cd Documents\galeno_guard.py
+```
+
+**4.** Roda o GALENO:
 ```
 python galeno_guard.py
 ```
+
+Pronto! Escolhe um número e o GALENO faz o resto! 🐱🛡️
 
 # 💜 Fim do GALENO GUARD - © 2026 VISDT-GALENO - Feito com carinho!
