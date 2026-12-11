@@ -15,19 +15,10 @@ O GALENO GUARD foi criado para proteger você de verdade, sem complicação!
 
 ### 🚀 Como usar?
 
-**1.** Baixar só o arquivo:
-**[👉 CLIQUE AQUI PARA BAIXAR O GALENO](https://raw.githubusercontent.com/VISDT/galeno-guard/main/galeno_guard.py)**
-Vai baixar o `galeno_guard.py` sozinho, sem pasta!
+**1.** Baixa e extrai o ZIP:
+**[👉 CLIQUE AQUI PARA BAIXAR](https://github.com/VISDT/galeno-guard/archive/refs/heads/main.zip)**
 
-**2.** Pesquisa **CMD** e abre como **Administrador**
+**2.** Clica 2 vezes no arquivo **GALENO.bat**
 
-**3.** Cola isso e aperta **Enter**:
-```
-cd %USERPROFILE%\Downloads
-```
-
-**4.** Agora cola e aperta **Enter**:
-```
-python galeno_guard.py
-```
+Pronto! O GALENO abre sozinho! 🐱🛡️
 # 💜 Fim do GALENO GUARD - © 2026 VISDT-GALENO - Feito com carinho!
