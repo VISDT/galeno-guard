@@ -16,4 +16,4 @@ O GALENO GUARD foi criado para proteger você de verdade, sem complicação!
 ### 🚀 Como usar?
 python galeno_guard.py
 
-### 💜 Feito por VISDT-GALENO
+# 💜 Fim do GALENO GUARD - © 2026 VISDT-GALENO - Feito com carinho!
