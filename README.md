@@ -21,9 +21,13 @@ Depois extrai o ZIP em Downloads
 
 **2.** Pesquisa **CMD** e abre como **Administrador**
 
-**3.** Cola:
+**3.** Cola isso e aperta **Enter**:
 ```
 cd %USERPROFILE%\Downloads\galeno-guard-main
+```
+
+**4.** Agora cola isso e aperta **Enter**:
+```
 python galeno_guard.py
 ```
 # 💜 Fim do GALENO GUARD - © 2026 VISDT-GALENO - Feito com carinho!
