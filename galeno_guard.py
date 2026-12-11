@@ -8,7 +8,14 @@ def limpar_tela():
     os.system('cls')
 
 while True:
-    limpar_tela()
+     limpar_tela()
+    print("")
+    print("")
+    print("")
+    print("")
+    print("")
+    print("")
+    print("")
     print("██╗   ██╗██╗███████╗██████╗ ████████╗")
     print("██║   ██║██║██╔════╝██╔══██╗╚══██╔══╝")
     print("██║   ██║██║███████╗██║  ██║   ██║     /\\_/\\")
